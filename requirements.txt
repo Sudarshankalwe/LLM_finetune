@@ -1,0 +1,11 @@
+transformers
+datasets
+peft
+accelerate
+bitsandbytes
+trl
+pandas
+torch>=2.11.0
+openpyxl
+PyPDF2
+python-docx

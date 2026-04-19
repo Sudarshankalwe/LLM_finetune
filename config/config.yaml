@@ -1,0 +1,11 @@
+model_name: Qwen/Qwen2-1.5B
+
+training:
+  batch_size: 2
+  epochs: 3
+  learning_rate: 2e-4
+
+lora:
+  r: 8
+  alpha: 16
+  dropout: 0.05
